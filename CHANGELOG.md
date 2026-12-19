@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added an inspection pilot safety and security guide, staging evidence checklist, and repository reporting guidance.
+
 ## v0.1.0 · 2026-12-19
 
 - Added the runnable tenant-scoped inspection support assistant, authored evaluation fixtures, and GitHub Actions verification.

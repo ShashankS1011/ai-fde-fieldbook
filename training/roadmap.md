@@ -19,6 +19,8 @@ If your time is limited, first reproduce the baseline and pilot using Sessions 3
 
 Carry your artifacts forward in the [delivery workbook](delivery-workbook.md). Review each stage with a peer playing the customer or receiving engineer. If the peer cannot verify the evidence, record the missing item and close it before relying on that result in the capstone.
 
+Use the [customer deployment roadmap](../projects/inspection-pilot/deployment-roadmap.md) during the integration and pilot sessions to distinguish learner milestones from customer release decisions.
+
 ## Choose an extension after the capstone
 
 | Path | Next project | Evidence of completion |

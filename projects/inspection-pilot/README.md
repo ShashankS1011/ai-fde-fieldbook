@@ -2,6 +2,8 @@
 
 **Your assignment:** Work with two synthetic manufacturers to pilot an assistant that helps inspection operators find the right runbook or send the ticket to a human reviewer. Own the delivery from the first customer meeting through rollback and handoff.
 
+Use the [customer deployment roadmap](deployment-roadmap.md) as the release review checklist for staging, shadow operation, the limited pilot, and handoff.
+
 ## 1. Discover the workflow
 
 Cedar and Maple use separate operating procedures. An operator submits a short description when an inspection issue appears. The quality lead owns the runbooks, the shift supervisor owns the manual queue, and the IT administrator owns the identity integration.

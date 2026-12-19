@@ -36,6 +36,8 @@ These are regression checks on an authored synthetic fixture. They establish exp
 
 The [inspection support pilot](projects/inspection-pilot/README.md) takes one customer workflow from discovery and acceptance criteria through shadow evaluation, rollout, rollback, and handoff. Run `python -m fde.pilot` to generate the simulation evidence.
 
+The [customer deployment roadmap](projects/inspection-pilot/deployment-roadmap.md) maps staging, shadow operation, visible pilot, and handoff to decision owners and release evidence.
+
 ## Reproduce or extend the evaluation
 
 The [research companion](projects/inspection-pilot/research/README.md) includes reproduction commands, a paired evaluation protocol, and templates for reporting results and release decisions.

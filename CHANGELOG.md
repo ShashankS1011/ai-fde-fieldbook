@@ -4,6 +4,8 @@
 
 - Added an inspection pilot safety and security guide, staging evidence checklist, and repository reporting guidance.
 
+- Added an inspection pilot governance guide with decision rights, change review triggers, and a decision record template.
+
 ## v0.1.0 · 2026-12-19
 
 - Added the runnable tenant-scoped inspection support assistant, authored evaluation fixtures, and GitHub Actions verification.

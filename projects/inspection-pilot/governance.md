@@ -15,6 +15,8 @@ Governance assigns decision authority and records the evidence used to exercise 
 
 The forward deployed engineer prepares the evidence and recommends a decision. The shift supervisor owns the manual intake workflow and brings operator feedback to the review. In a teaching cohort, assign a learner or instructor to each decision role before the simulation.
 
+Use the [privacy guide](privacy.md) to document customer data flows and obtain review before changing what is collected, retained, or shared.
+
 ## When to reopen a decision
 
 Reopen the relevant gate when a change affects the intended use, tenant or identity scope, source catalog, retrieval or model logic, response contract, or fallback route. Record the proposed revision, re-run the affected checks, and obtain approval from the owner before exposing the change to the cohort. Use the [safety and security guide](safety-security.md) to identify the evidence needed.

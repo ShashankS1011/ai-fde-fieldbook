@@ -60,3 +60,7 @@ Inspect ticket T01 and T02 for tenant-specific citations. Check T03 through T05 
 ### Learner submission
 
 Submit a discovery brief, acceptance matrix, the generated JSON evidence, an annotated trace for one escalated ticket, and a one-page release decision with owners. To deepen the exercise, introduce a new scenario that challenges the current retrieval policy and explain the operational effect of its failure. Grade the submission with the [capstone rubric](../../docs/assessment.md).
+
+## Research and teaching extension
+
+Use the [research companion](research/README.md) to reproduce the reference results, design a paired policy comparison, and document reviewer judgments and the limits of the evidence. It includes study, annotation, and reporting templates.

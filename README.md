@@ -6,6 +6,10 @@ You are embedded with a quality team whose inspection operators spend time findi
 
 The runnable reference lab uses Python 3.11+, synthetic data, and deterministic retrieval. It requires no third-party packages, cloud account, or model credentials. The later labs ask learners to extend the baseline and defend a deployment decision.
 
+## Start the step-by-step course
+
+Follow the [eight-session training](training/README.md) from customer discovery through implementation, evaluation, pilot rollout, and handoff. Use the [delivery workbook](training/delivery-workbook.md) to collect the evidence for your capstone.
+
 ## Run the first lab
 
 From the repository root:

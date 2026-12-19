@@ -46,6 +46,8 @@ The [inspection pilot safety and security guide](projects/inspection-pilot/safet
 
 The [inspection pilot governance guide](projects/inspection-pilot/governance.md) defines decision owners, review triggers, and a reusable decision record.
 
+The [inspection pilot privacy guide](projects/inspection-pilot/privacy.md) covers data minimization, retention, and review before customer data reaches external services.
+
 ## Reproduce or extend the evaluation
 
 The [research companion](projects/inspection-pilot/research/README.md) includes reproduction commands, a paired evaluation protocol, and templates for reporting results and release decisions.

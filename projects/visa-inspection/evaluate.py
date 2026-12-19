@@ -33,7 +33,26 @@ def load_split(path, category):
     return reference[calibration_size:], reference[:calibration_size], test
 
 
-def extract_features(archive, category, rows):
+def image_features(image, method):
+    rgb = ImageOps.exif_transpose(image).convert("RGB")
+    if method == "rgb-grid":
+        grid = rgb.resize((12, 12), Image.Resampling.BOX)
+        return np.asarray(grid, dtype=np.float64).ravel() / 255.0
+
+    gray = np.asarray(rgb.convert("L").resize((96, 96), Image.Resampling.BOX),
+                      dtype=np.float64) / 255.0
+    horizontal = np.abs(np.diff(gray, axis=1, append=gray[:, -1:]))
+    vertical = np.abs(np.diff(gray, axis=0, append=gray[-1:, :]))
+    tiles = gray.reshape(12, 8, 12, 8)
+    return np.stack([
+        tiles.mean(axis=(1, 3)),
+        tiles.std(axis=(1, 3)),
+        horizontal.reshape(12, 8, 12, 8).mean(axis=(1, 3)),
+        vertical.reshape(12, 8, 12, 8).mean(axis=(1, 3)),
+    ], axis=-1)
+
+
+def extract_features(archive, category, rows, method):
     wanted = {row["image"] for row in rows}
     features = {}
     with tarfile.open(archive, "r:") as source:
@@ -49,25 +68,27 @@ def extract_features(archive, category, rows):
             with source.extractfile(member) as stream:
                 encoded = stream.read()
             with Image.open(io.BytesIO(encoded)) as image:
-                rgb = ImageOps.exif_transpose(image).convert("RGB")
-                grid = rgb.resize((12, 12), Image.Resampling.BOX)
-                features[relative] = np.asarray(grid, dtype=np.float64).ravel() / 255.0
+                features[relative] = image_features(image, method)
     missing = wanted - features.keys()
     if missing:
         raise ValueError(f"{len(missing)} images missing, including {min(missing)}")
     return features
 
 
-def evaluate(archive, split, category):
+def evaluate(archive, split, category, method="rgb-grid"):
     train, calibration, test = load_split(split, category)
-    features = extract_features(archive, category, train + calibration + test)
+    features = extract_features(archive, category, train + calibration + test, method)
     reference = np.stack([features[row["image"]] for row in train])
     center = reference.mean(axis=0)
     scale = np.maximum(reference.std(axis=0), 0.02)
 
     def score(row):
         standardized = (features[row["image"]] - center) / scale
-        return float(np.sqrt(np.mean(standardized ** 2)))
+        if method == "rgb-grid":
+            return float(np.sqrt(np.mean(standardized ** 2)))
+        tile_scores = np.sqrt(np.mean(standardized ** 2, axis=-1)).ravel()
+        top_tiles = max(1, tile_scores.size // 10)
+        return float(np.partition(tile_scores, -top_tiles)[-top_tiles:].mean())
 
     calibration_scores = [score(row) for row in calibration]
     threshold = float(np.quantile(calibration_scores, 0.95, method="higher"))
@@ -87,6 +108,7 @@ def evaluate(archive, split, category):
     return {
         "dataset": "VisA 20220922",
         "category": category,
+        "method": method,
         "split_sha256": hashlib.sha256(split.read_bytes()).hexdigest(),
         "training_normals": len(train),
         "calibration_normals": len(calibration),
@@ -109,10 +131,11 @@ def main():
     parser.add_argument("--archive", type=Path, required=True)
     parser.add_argument("--split", type=Path, required=True)
     parser.add_argument("--category", default="candle")
+    parser.add_argument("--method", choices=["rgb-grid", "patch-texture"], default="rgb-grid")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     try:
-        report = evaluate(args.archive, args.split, args.category)
+        report = evaluate(args.archive, args.split, args.category, args.method)
         args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     except (OSError, ValueError, tarfile.TarError, KeyError) as error:
         parser.exit(2, f"Evaluation failed: {error}\n")

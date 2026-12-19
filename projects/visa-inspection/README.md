@@ -52,3 +52,5 @@ The [publisher's dataset license](https://github.com/amazon-science/spot-diff/bl
 ## Reference run
 
 See the [worked evaluation and release decision](reference-results.md) for measured results from the publisher archive.
+
+The [paired capsules comparison](candidate-comparison.md) evaluates a patch-texture candidate against the RGB grid on the same real test images and applies the exercise's release gates.

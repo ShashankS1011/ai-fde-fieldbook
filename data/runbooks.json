@@ -1,0 +1,7 @@
+[
+  {"id":"rb-01","tenant":"cedar","title":"Camera blur","terms":["blur","blurry","focus"],"guidance":"Compare the current inspection image to the approved reference image. Ask the quality lead to review the station if the blur persists."},
+  {"id":"rb-02","tenant":"cedar","title":"Missing inspection frames","terms":["missing","frames","dropped"],"guidance":"Record the affected station and timestamps. Ask the line supervisor to review the inspection event log."},
+  {"id":"rb-03","tenant":"cedar","title":"False rejects","terms":["reject","rejects","rejection"],"guidance":"Gather sample images and the product lot identifier. Ask the quality lead to verify the labels before changing inspection settings."},
+  {"id":"rb-04","tenant":"maple","title":"Camera blur","terms":["blur","blurry","focus"],"guidance":"Capture an example inspection image and open a review with the imaging team."},
+  {"id":"rb-05","tenant":"maple","title":"Color mismatch","terms":["color","colour","tint"],"guidance":"Compare the inspection image with the approved color reference for the lot."}
+]

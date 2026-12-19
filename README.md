@@ -1,2 +1,54 @@
-# ai-fde-fieldbook
-Hands-on AI Forward Deployed Engineering labs for customer discovery, evaluation, pilot rollout, rollback, and handoff.
+# AI Forward Deployed Engineering Fieldbook
+
+**Build, evaluate, and hand off an AI-assisted workflow for a manufacturing customer.**
+
+You are embedded with a quality team whose inspection operators spend time finding the correct response to camera blur, dropped frames, and false rejects. Your remit is to clarify the customer’s workflow, prove the system answers from authorized runbooks, design a bounded pilot, and leave the customer with an operable service.
+
+The runnable reference lab uses Python 3.11+, synthetic data, and deterministic retrieval. It requires no third-party packages, cloud account, or model credentials. The later labs ask learners to extend the baseline and defend a deployment decision.
+
+## Run the first lab
+
+From the repository root:
+
+```bash
+python -m fde ask --tenant cedar "The inspection image is blurry"
+python -m fde ask --tenant cedar "Blurry frames"
+python -m fde evaluate
+python -m unittest discover -s tests -v
+```
+
+On systems where the Python command is `python3`, substitute that command above.
+
+The first query cites Cedar's camera-blur runbook. The second escalates because two runbooks tie. Run the same blur query as Maple to see a different citation. The tenant parameter represents trusted context supplied to the local simulator. In an integrated service, derive that context from the authenticated session before retrieval.
+
+| Policy | Exact decision and citation matches on the supplied fixture |
+| --- | ---: |
+| Always escalate | 5 / 12 |
+| Tenant-scoped keyword retrieval with abstention | 12 / 12 |
+
+These are regression checks on an authored synthetic fixture. They establish expected local behavior for those cases. Use a separate, frozen evaluation set and customer-approved pilot measures to assess generalization and impact.
+
+## Follow the delivery
+
+| Lab | Work | Evidence to submit |
+| --- | --- | --- |
+| 1. Discover and scope | Map the operator workflow and agree on pilot outcomes | Discovery brief and acceptance matrix |
+| 2. Build a baseline | Run the local system and explain its decisions | Architecture decision record and evaluation report |
+| 3. Add a model | Compare a model-backed answerer against the baseline | Held-out comparison and trace examples |
+| 4. Integrate and pilot | Design identity, rollout, telemetry, and rollback | Staging checklist and rollback drill |
+| 5. Hand off | Run a customer review and transfer ownership | Go/no-go memo, rubric, and runbook |
+
+Start with the [guided labs](docs/labs.md), then use the [pilot packet](docs/pilot.md) and [assessment rubric](docs/assessment.md).
+
+## Request flow
+
+```mermaid
+flowchart TD
+    A["Tenant context and operator question"] --> B["Filter runbooks by tenant"]
+    B --> C["Score eligible runbooks"]
+    C --> D{"One positive top match?"}
+    D -->|Yes| E["Return excerpt and citation"]
+    D -->|No| F["Escalate for human review"]
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a new scenario or improve the evaluation.

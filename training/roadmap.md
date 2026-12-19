@@ -27,6 +27,7 @@ Use the [customer deployment roadmap](../projects/inspection-pilot/deployment-ro
 | --- | --- | --- |
 | Applied AI engineering | Add a model-backed answerer and compare it with the deterministic reference | Frozen comparison with per-case citations, unsupported answers, and review workload |
 | Deployment and operations | Connect a mock identity provider and ticket queue in staging | Integration checks, timed rollback, and a handoff a second engineer can execute |
+| Portfolio and interview | Build a public case study and rehearse a customer-facing demo | [Portfolio and Interview Roadmap](portfolio-interview-roadmap.md) |
 | Research | Extend the synthetic study with independent annotation and a prespecified paired analysis | Versioned protocol, case-level results, and an explicit account of limits on generalization |
 
 The [inspection pilot](../projects/inspection-pilot/README.md) is the shared case. Use the [research companion](../projects/inspection-pilot/research/README.md) for study templates and the [capstone rubric](../docs/assessment.md) to review the final evidence packet.

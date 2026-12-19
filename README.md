@@ -10,6 +10,8 @@ The runnable reference lab uses Python 3.11+, synthetic data, and deterministic 
 
 Use the [learning roadmap](training/roadmap.md) to plan your milestones. Follow the [eight-session training](training/README.md) from customer discovery through implementation, evaluation, pilot rollout, and handoff. Use the [delivery workbook](training/delivery-workbook.md) to collect the evidence for your capstone.
 
+Use the [Portfolio and Interview Roadmap](training/portfolio-interview-roadmap.md) to turn your capstone into a case study, runnable demo, and interview evidence.
+
 ## Run the first lab
 
 From the repository root:

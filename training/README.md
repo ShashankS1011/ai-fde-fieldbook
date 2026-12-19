@@ -4,6 +4,8 @@
 
 **Format:** Eight sessions of roughly 60–120 minutes, plus capstone preparation. Work alone or pair with someone playing the customer. The labs use Python 3.11+, Git, and synthetic data. The core course runs locally without API keys. A live model integration is optional.
 
+See the [learning roadmap](roadmap.md) for pacing, milestone evidence, and post-capstone paths.
+
 | Session | Work | Evidence |
 | --- | --- | --- |
 | 1 | Discover the customer workflow | Discovery brief and process map |

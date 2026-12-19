@@ -4,6 +4,8 @@ Use this roadmap to decide whether the inspection support assistant is ready to 
 
 Use the [safety and security guide](safety-security.md) to review the operating boundary and collect evidence for each applicable gate.
 
+Use the [governance guide](governance.md) to assign decision rights, record approvals, and decide when to reopen a release gate.
+
 ## Stage gates and decision owners
 
 | Stage | Accountable decision owner | Required evidence to advance | Hold or rollback decision |

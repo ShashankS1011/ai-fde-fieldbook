@@ -48,6 +48,10 @@ The [inspection pilot governance guide](projects/inspection-pilot/governance.md)
 
 The [inspection pilot privacy guide](projects/inspection-pilot/privacy.md) covers data minimization, retention, and review before customer data reaches external services.
 
+## Run the real-image VisA project
+
+The [VisA inspection pilot](projects/visa-inspection/README.md) scores real industrial inspection images and uses measured anomaly review and normal-image review rates to make a release decision.
+
 ## Reproduce or extend the evaluation
 
 The [research companion](projects/inspection-pilot/research/README.md) includes reproduction commands, a paired evaluation protocol, and templates for reporting results and release decisions.

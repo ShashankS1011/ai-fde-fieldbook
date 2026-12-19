@@ -70,3 +70,7 @@ flowchart TD
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a new scenario or improve the evaluation.
+
+## Follow updates
+
+See the [changelog](CHANGELOG.md) for project changes and the [maintainer guide](MAINTAINERS.md) for cohort feedback, release verification, and ongoing ownership.

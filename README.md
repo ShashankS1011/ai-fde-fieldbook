@@ -44,6 +44,8 @@ The [customer case packet](projects/inspection-pilot/customer-case/README.md) ad
 
 The [inspection pilot safety and security guide](projects/inspection-pilot/safety-security.md) covers the read-only OT boundary, tenant access, source approval, and manual fallback. See [SECURITY.md](SECURITY.md) for repository reporting guidance.
 
+The [inspection pilot governance guide](projects/inspection-pilot/governance.md) defines decision owners, review triggers, and a reusable decision record.
+
 ## Reproduce or extend the evaluation
 
 The [research companion](projects/inspection-pilot/research/README.md) includes reproduction commands, a paired evaluation protocol, and templates for reporting results and release decisions.

@@ -2,6 +2,8 @@
 
 Use this roadmap to decide whether the inspection support assistant is ready to move from a local exercise into customer staging, shadow operation, a limited pilot, and ongoing service. The project currently supplies synthetic replay evidence for teaching. Each customer gate requires evidence from the relevant environment.
 
+Use the [safety and security guide](safety-security.md) to review the operating boundary and collect evidence for each applicable gate.
+
 ## Stage gates and decision owners
 
 | Stage | Accountable decision owner | Required evidence to advance | Hold or rollback decision |

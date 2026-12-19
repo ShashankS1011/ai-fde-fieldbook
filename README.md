@@ -42,6 +42,8 @@ The [customer deployment roadmap](projects/inspection-pilot/deployment-roadmap.m
 
 The [customer case packet](projects/inspection-pilot/customer-case/README.md) adds a changeover scenario, 12 synthetic incident cards, simulated customer acceptance criteria, and an instructor debrief.
 
+The [inspection pilot safety and security guide](projects/inspection-pilot/safety-security.md) covers the read-only OT boundary, tenant access, source approval, and manual fallback. See [SECURITY.md](SECURITY.md) for repository reporting guidance.
+
 ## Reproduce or extend the evaluation
 
 The [research companion](projects/inspection-pilot/research/README.md) includes reproduction commands, a paired evaluation protocol, and templates for reporting results and release decisions.

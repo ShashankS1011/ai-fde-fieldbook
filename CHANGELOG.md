@@ -1,0 +1,10 @@
+# Changelog
+
+## Unreleased
+
+## Initial fieldbook baseline
+
+- Added the runnable tenant-scoped inspection support assistant, authored evaluation fixtures, and GitHub Actions verification.
+- Added an end-to-end inspection pilot with shadow routing, visible suggestions, manual rollback, and replay evidence.
+- Added an eight-session course, delivery workbook, assessment rubric, and learning, customer deployment, and portfolio roadmaps.
+- Added a research companion with a paired evaluation protocol and a synthetic customer case packet with 12 incident cards.

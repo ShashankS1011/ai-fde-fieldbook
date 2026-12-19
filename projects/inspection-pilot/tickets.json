@@ -1,0 +1,8 @@
+[
+  {"id":"T01","operator":"cedar-operator","question":"The image has lost focus.","expected":"answer","citation":"rb-01"},
+  {"id":"T02","operator":"maple-operator","question":"The image has lost focus.","expected":"answer","citation":"rb-04"},
+  {"id":"T03","operator":"cedar-operator","question":"The product has a color tint.","expected":"escalate","citation":null},
+  {"id":"T04","operator":"cedar-operator","question":"We have blurry frames.","expected":"escalate","citation":null},
+  {"id":"T05","operator":"maple-operator","question":"When does the replacement arrive?","expected":"escalate","citation":null},
+  {"id":"T06","operator":"cedar-operator","question":"Our reject rate went up.","expected":"answer","citation":"rb-03"}
+]

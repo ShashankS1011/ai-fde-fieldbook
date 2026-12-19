@@ -28,6 +28,10 @@ The first query cites Cedar's camera-blur runbook. The second escalates because 
 
 These are regression checks on an authored synthetic fixture. They establish expected local behavior for those cases. Use a separate, frozen evaluation set and customer-approved pilot measures to assess generalization and impact.
 
+## Run an end-to-end forward deployment
+
+The [inspection support pilot](projects/inspection-pilot/README.md) takes one customer workflow from discovery and acceptance criteria through shadow evaluation, rollout, rollback, and handoff. Run `python -m fde.pilot` to generate the simulation evidence.
+
 ## Follow the delivery
 
 | Lab | Work | Evidence to submit |

@@ -4,6 +4,8 @@
 
 Use the [customer deployment roadmap](deployment-roadmap.md) as the release review checklist for staging, shadow operation, the limited pilot, and handoff.
 
+Use the [customer case packet](customer-case/README.md) to practice discovery and triage when a packaging changeover produces apparent false rejects.
+
 ## 1. Discover the workflow
 
 Cedar and Maple use separate operating procedures. An operator submits a short description when an inspection issue appears. The quality lead owns the runbooks, the shift supervisor owns the manual queue, and the IT administrator owns the identity integration.

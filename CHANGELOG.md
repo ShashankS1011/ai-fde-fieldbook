@@ -10,6 +10,8 @@
 
 - Added a VisA real-image inspection companion with a reproducible image baseline and a worked hold decision.
 
+- Added a VisA patch-texture candidate, paired comparison tool, and measured capsules staging decision.
+
 ## v0.1.0 · 2026-12-19
 
 - Added the runnable tenant-scoped inspection support assistant, authored evaluation fixtures, and GitHub Actions verification.

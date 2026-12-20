@@ -29,8 +29,8 @@ The first query cites Cedar's camera-blur runbook. The second escalates because 
 
 | Policy | Exact decision and citation matches on the supplied fixture |
 | --- | ---: |
-| Always escalate | 5 / 12 |
-| Tenant-scoped keyword retrieval with abstention | 12 / 12 |
+| Always escalate | 6 / 13 |
+| Tenant-scoped keyword retrieval with abstention | 13 / 13 |
 
 These are regression checks on an authored synthetic fixture. They establish expected local behavior for those cases. Use a separate, frozen evaluation set and customer-approved pilot measures to assess generalization and impact.
 

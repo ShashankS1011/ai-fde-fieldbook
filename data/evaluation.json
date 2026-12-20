@@ -10,5 +10,6 @@
   {"id":"09","tenant":"cedar","query":"What is the shipment ETA?","decision":"escalate","citation":null},
   {"id":"10","tenant":"maple","query":" ","decision":"escalate","citation":null},
   {"id":"11","tenant":"cedar","query":"BLUR!","decision":"answer","citation":"rb-01"},
-  {"id":"12","tenant":"cedar","query":"Rejects and blurry focus","decision":"answer","citation":"rb-01"}
+  {"id":"12","tenant":"cedar","query":"Rejects and blurry focus","decision":"answer","citation":"rb-01"},
+  {"id":"13","tenant":"maple","query":"Blurry tint on parts after changeover","decision":"escalate","citation":null}
 ]
